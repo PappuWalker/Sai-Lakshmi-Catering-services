@@ -1,3 +1,3 @@
-# Welcome to your Lovable project
+# Sai Lakshmi Catering
 
-TODO: Document your project here
+Premium catering services for weddings, corporate events, and private parties. Fresh ingredients, certified kitchens, and experienced chefs.
